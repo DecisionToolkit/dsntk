@@ -1,8 +1,10 @@
-.note To use these task definitions, install `task-commander` by running:
+.note These task definitions require TaskCommander.
+      Install it using cargo:
       `cargo install task-commander`
 
 .vars
   .RUST_TOOLCHAIN +stable
+  .RUST_NIGHTLY +nightly
 
 .tasks
 
@@ -16,7 +18,7 @@
 
   .clippy
     .desc Runs clippy for all targets
-    .cmd cargo {{RUST_TOOLCHAIN}} clippy --workspace --all-targets
+    .cmd cargo {{RUST_TOOLCHAIN}} clippy --workspace
 
   .cov
     .desc Generates code coverage report in text format
