@@ -119,7 +119,7 @@ tasks:
   fmt:
     desc: Runs the code formatter
     cmds:
-      - cmd: cargo +nightly fmt --all
+      - cmd: cargo +stable fmt --all
 
   install:
     desc: Builds and installs release version from local sources
