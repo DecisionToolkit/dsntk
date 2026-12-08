@@ -690,7 +690,6 @@ name = "dsntk-common"
 version = "0.3.1-dev"
 dependencies = [
  "dsntk-macros",
- "serde",
  "uriparse",
  "url",
  "urlencoding",

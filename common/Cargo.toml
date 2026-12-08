@@ -12,7 +12,6 @@ license = { workspace = true }
 edition = { workspace = true }
 
 [dependencies]
-serde = { workspace = true }
 uuid = { workspace = true }
 uriparse = { workspace = true }
 url = { workspace = true }
